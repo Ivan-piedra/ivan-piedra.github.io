@@ -1,9 +1,9 @@
-"""From the notebook directory run python service/audit.py. Uses SQLite in memory."""
+"""From the notebook directory run python audit.py. Uses SQLite in memory."""
 from pathlib import Path
 import csv
 import sqlite3
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parent
 with (ROOT / "data/service_ratings.csv").open(newline="") as f:
     rows = [(r["form_id"], r["item"], int(r["stars"]) if r["stars"] else None)
             for r in csv.DictReader(f)]

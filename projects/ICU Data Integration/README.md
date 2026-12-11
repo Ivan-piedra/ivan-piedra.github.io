@@ -1,8 +1,10 @@
-# ICU data integration
+# ICU Data Integration
+
+[Open the notebook](ICU%20Data%20Integration.ipynb)
 
 Team coursework · UCLA Biostatistics 203B
 
-The notebook and cohort-check.sql one level up use three synthetic stays. Run the SQL in a new SQLite 3.25+ database. The example checks the latest available lab at entry and the first in-stay vital sign. It also keeps a stay with no eligible lab.
+The notebook and cohort-check.sql use three synthetic stays. Run the SQL in a new SQLite 3.25+ database. The example checks the latest available lab at entry and the first in-stay vital sign. It also keeps a stay with no eligible lab.
 
 ## From the original project
 

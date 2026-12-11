@@ -1,8 +1,10 @@
-# Study design and modeling
+# Early Kidney Injury Prediction
+
+[Open the notebook](Early%20Kidney%20Injury%20Prediction.ipynb)
 
 Team coursework · UCLA Biostatistics 203B / 212A
 
-I worked on the observation window and feature definitions. The report’s aggregate scores in ../data/aki_metrics.csv are the reference for the notebook. The notebook runs with base R without clinical records.
+I worked on the observation window and feature definitions. The report’s aggregate scores in data/aki_metrics.csv are the reference for the notebook. The notebook runs with base R without clinical records.
 
 **Code edition** · workflow.R adapts the local project analysis to read from a configurable folder. Its recipe follows the submitted report’s order of median imputation before the correlation filter. The code builds the cohort, defines the operational outcome, derives first-day variables, excludes label sources, tunes two tree models and evaluates all three models. Split and tuning seeds follow the course workflow. The source is provided for inspection. Exact agreement with the original fit has not been tested on a new clinical extract.
 

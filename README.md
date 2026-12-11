@@ -8,24 +8,29 @@ I’m a UCLA graduate student with a background in economics. I’m looking for 
 
 ## Selected projects
 
-| Notebook | Tools | My work | Code and inputs |
+Open a project title to read its notebook with the saved results. The files link brings together its code, inputs and project notes.
+
+| Project notebook | Tools | Project context | Project files |
 | --- | --- | --- | --- |
-| [Service Quality & Satisfaction Analysis](02-feedback-quality.ipynb) | Excel, SQL, R | Internship Project · Reconstructed with Synthetic Data<br>I proposed an eight-dimension rating scale. For this version I analyzed the impact of skipped items. | [Excel workbook](Service-Ratings.xlsx) · [Validation](service/README.md) |
-| [Clinical Trial Model Comparison](03-model-evaluation.ipynb) | Python, scikit-learn, XGBoost | UCLA 212B team coursework. I led the Python model comparison and revisited the review budget. | [Training grids and saved test results](actg/README.md) |
-| [E-commerce Reconciliation](04-ecommerce-reconciliation.ipynb) | SQL, SQLite | Internship Project · Reconstructed with Synthetic Data<br>I reconciled sales in MySQL. For this version I tested whether a partial rerun missed late postings. | [SQL, reports and 12 tests](reconciliation/README.md) |
-| [BMI and Insulin Resistance](05-swan-trajectories.ipynb) | R, nlme | UCLA M236 individual coursework. I fitted a longitudinal model and checked the association under alternative assumptions. | [SWAN analysis and validation](swan/README.md) |
-| [Video Performance Analysis](01-video-growth.ipynb) | Python, pandas | Independent. I ranked my own posts and checked whether one breakout changed the result. | [Masked indices and export preparation](video/README.md) |
-| [ICU Data Integration](06-icu-data-integration.ipynb) | R, SQL, BigQuery, Shiny | UCLA 203B team coursework. Our team built a stay-level dataset and an interactive Shiny app. | [BigQuery and Shiny code](icu/README.md) · [SQLite example](cohort-check.sql) |
-| [Early Kidney Injury Prediction](07-aki-prediction.ipynb) | R, tidymodels | UCLA 203B / 212A team coursework. I contributed to the observation window and feature definitions. | [Study workflow and Shiny source](aki/README.md) |
+| [Service Quality & Satisfaction Analysis](projects/Service%20Quality/Service%20Quality%20and%20Satisfaction%20Analysis.ipynb) | Excel, SQL, R | Internship project · Reconstructed with synthetic data | [Files](projects/Service%20Quality) |
+| [Clinical Trial Model Comparison](projects/Clinical%20Trial%20Models/Clinical%20Trial%20Model%20Comparison.ipynb) | Python, scikit-learn, XGBoost | UCLA 212B · Team coursework | [Files](projects/Clinical%20Trial%20Models) |
+| [E-commerce Reconciliation](projects/E-commerce%20Reconciliation/E-commerce%20Reconciliation.ipynb) | SQL, SQLite | Internship project · Reconstructed with synthetic data | [Files](projects/E-commerce%20Reconciliation) |
+| [BMI and Insulin Resistance](projects/Insulin%20Resistance/BMI%20and%20Insulin%20Resistance.ipynb) | R, nlme | UCLA M236 · Individual coursework | [Files](projects/Insulin%20Resistance) |
+| [Video Performance Analysis](projects/Video%20Performance/Video%20Performance%20Analysis.ipynb) | Python, pandas | Independent project · Personal Bilibili data | [Files](projects/Video%20Performance) |
+| [ICU Data Integration](projects/ICU%20Data%20Integration/ICU%20Data%20Integration.ipynb) | R, SQL, BigQuery, Shiny | UCLA 203B · Team coursework | [Files](projects/ICU%20Data%20Integration) |
+| [Early Kidney Injury Prediction](projects/Kidney%20Injury%20Prediction/Early%20Kidney%20Injury%20Prediction.ipynb) | R, tidymodels | UCLA 203B / 212A · Team coursework | [Files](projects/Kidney%20Injury%20Prediction) |
 
-## Running the notebooks
+<details>
+<summary>Running the notebooks</summary>
 
-Open any notebook to read its code, plot and saved output. To rerun it, start Jupyter in this folder and keep the subfolders in place. All seven notebooks run offline once their packages are installed.
+Open Jupyter in the folder for the project you want to run. All seven notebooks work offline once their dependencies are installed.
 
-- **Python** · Python 3.10+, pandas, scikit-learn 1.2–1.7, Matplotlib 3.6+ and SQLite 3.25+. The optional ACTG training run has [separate requirements](actg/requirements.txt).
-- **R** · R 4.2+ and IRkernel for the service, SWAN, ICU and kidney injury notebooks. The notebooks use base R. The full research workflows have additional dependencies and input requirements in their guides.
-- **SQL** · Run [the reconciliation example](reconciliation/demo.sql) and [the ICU join check](cohort-check.sql) in separate fresh SQLite databases. To import and test the service ratings, run `python service/audit.py` from this directory.
-- **Excel** · Use the selector in Summary B8 in a version with XLOOKUP. The workbook and CSV store separate copies of the starting ratings.
+- The Python notebooks use Python 3.10+, pandas, scikit-learn 1.2–1.7, Matplotlib 3.6+ and SQLite 3.25+. The clinical trial project lists separate dependencies for training the models.
+- The service quality, BMI, ICU and kidney injury notebooks run with R 4.2+ and IRkernel. Their project guides cover the original research workflows and any additional data access they require.
+- The service quality project includes an Excel workbook with an item selector in Summary B8 (requires XLOOKUP). Open its project guide to run the SQLite validation.
+- The e-commerce and ICU folders each include a standalone SQL example. Run each in a fresh SQLite database.
+
+</details>
 
 ## Sources
 

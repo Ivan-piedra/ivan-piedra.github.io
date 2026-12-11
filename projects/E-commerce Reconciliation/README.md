@@ -1,5 +1,7 @@
 # E-commerce Reconciliation
 
+[Open the notebook](E-commerce%20Reconciliation.ipynb)
+
 **Shiyu Guo · SQL · Internship Project · Reconstructed with Synthetic Data**
 
 During my e-commerce internship, I used MySQL to reconcile sales and summarize expenses for finance. For this portfolio, I recreated two month-end closes in SQLite and added a test for a second posting on an order that had already matched. Would a review limited to the original exceptions catch it?
@@ -13,7 +15,7 @@ python src/run.py
 python src/test_reconcile.py
 ```
 
-The first command refreshes the four report CSVs. The second runs 12 checks, including an independent comparison of every key at every cutoff. The notebook one directory up adds commentary and a chart using Matplotlib. Open it with that parent directory as the Jupyter working directory.
+The first command refreshes the four report CSVs. The second runs 12 checks, including an independent comparison of every key at every cutoff. The notebook in this folder adds commentary and a chart using Matplotlib. Run it with this folder as the working directory.
 
 For SQL alone, run [demo.sql](demo.sql) once in a fresh, empty database. It creates tables and views with the prefix rc_, inserts the synthetic data and ends with four queries. It contains no destructive statements. The script uses syntax intended for MySQL 8 and SQLite. The verified runtime is SQLite. To rebuild this file from the supplied CSVs, run `python src/run.py --mysql > demo.sql`. To regenerate the original inputs in a disposable copy, run `python src/generate.py` with Python 3.12 and then rebuild the reports and script.
 
