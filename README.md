@@ -13,10 +13,10 @@ Open a project title to read its notebook with the saved results. The files link
 | Project notebook | Tools | Project context | Project files |
 | --- | --- | --- | --- |
 | [Service Quality & Satisfaction Analysis](projects/Service%20Quality/Service%20Quality%20and%20Satisfaction%20Analysis.ipynb) | Excel, SQL, R | Internship project · Reconstructed with synthetic data | [Files](projects/Service%20Quality) |
-| [Clinical Trial Model Comparison](projects/Clinical%20Trial%20Models/Clinical%20Trial%20Model%20Comparison.ipynb) | Python, scikit-learn, XGBoost | UCLA 212B · Team coursework | [Files](projects/Clinical%20Trial%20Models) |
-| [E-commerce Reconciliation](projects/E-commerce%20Reconciliation/E-commerce%20Reconciliation.ipynb) | SQL, SQLite | Internship project · Reconstructed with synthetic data | [Files](projects/E-commerce%20Reconciliation) |
-| [BMI and Insulin Resistance](projects/Insulin%20Resistance/BMI%20and%20Insulin%20Resistance.ipynb) | R, nlme | UCLA M236 · Individual coursework | [Files](projects/Insulin%20Resistance) |
 | [Video Performance Analysis](projects/Video%20Performance/Video%20Performance%20Analysis.ipynb) | Python, pandas | Independent project · Personal Bilibili data | [Files](projects/Video%20Performance) |
+| [E-commerce Reconciliation](projects/E-commerce%20Reconciliation/E-commerce%20Reconciliation.ipynb) | SQL, SQLite | Internship project · Reconstructed with synthetic data | [Files](projects/E-commerce%20Reconciliation) |
+| [Clinical Trial Model Comparison](projects/Clinical%20Trial%20Models/Clinical%20Trial%20Model%20Comparison.ipynb) | Python, scikit-learn, XGBoost | UCLA 212B · Team coursework | [Files](projects/Clinical%20Trial%20Models) |
+| [BMI and Insulin Resistance](projects/Insulin%20Resistance/BMI%20and%20Insulin%20Resistance.ipynb) | R, nlme | UCLA M236 · Individual coursework | [Files](projects/Insulin%20Resistance) |
 | [ICU Data Integration](projects/ICU%20Data%20Integration/ICU%20Data%20Integration.ipynb) | R, SQL, BigQuery, Shiny | UCLA 203B · Team coursework | [Files](projects/ICU%20Data%20Integration) |
 | [Early Kidney Injury Prediction](projects/Kidney%20Injury%20Prediction/Early%20Kidney%20Injury%20Prediction.ipynb) | R, tidymodels | UCLA 203B / 212A · Team coursework | [Files](projects/Kidney%20Injury%20Prediction) |
 

@@ -4,7 +4,7 @@
 
 **Internship Project** · Reconstructed with Synthetic Data
 
-During my community service internship, I reviewed feedback in Excel and proposed a five-star scale across eight service dimensions to my supervisor. The team incorporated parts of that proposal into its review. For this portfolio, I built a workbook and added SQL checks and an R analysis to see how unanswered questions affect the reported score.
+During my summer internship at New Hang Social Work Service Center in Beijing, I reviewed feedback in Excel and proposed a five-star scale across eight service dimensions to my supervisor. The team incorporated parts of that proposal into its review. After returning to the U.S., I supported the center remotely and volunteered on later visits to Beijing. For this portfolio, I built a workbook and added SQL checks and an R analysis to see how unanswered questions affect the reported score.
 
 This exercise uses 112 simulated forms with eight items each. One row represents a form and an item, even if the respondent skipped that item. The program expects forms S001 through S112 and the eight labels in audit.py.
 
