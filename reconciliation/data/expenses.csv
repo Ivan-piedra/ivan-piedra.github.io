@@ -1,0 +1,351 @@
+expense_id,posted_on,category,expense_state,amount_cents
+E0001,2025-04-19,International freight,posted,209292
+E0002,2025-04-24,International freight,void,210607
+E0003,2025-04-07,International freight,posted,140273
+E0004,2025-04-23,International freight,posted,187769
+E0005,2025-04-05,Customs brokerage,posted,33986
+E0006,2025-04-13,Customs brokerage,posted,26286
+E0007,2025-04-28,Customs brokerage,void,24272
+E0008,2025-04-15,Customs brokerage,posted,33275
+E0009,2025-04-01,Customs brokerage,posted,42855
+E0010,2025-04-18,Local delivery,posted,15449
+E0011,2025-04-22,Local delivery,posted,12929
+E0012,2025-04-28,Local delivery,posted,18132
+E0013,2025-04-05,Local delivery,posted,17185
+E0014,2025-04-13,Local delivery,posted,13477
+E0015,2025-04-14,Local delivery,posted,14693
+E0016,2025-04-23,Local delivery,void,14798
+E0017,2025-04-16,Local delivery,posted,10836
+E0018,2025-04-01,Local delivery,posted,16819
+E0019,2025-04-21,Local delivery,posted,17839
+E0020,2025-04-05,Local delivery,posted,14865
+E0021,2025-04-14,Local delivery,posted,8892
+E0022,2025-04-17,Local delivery,posted,10441
+E0023,2025-04-28,Local delivery,posted,18192
+E0024,2025-04-11,Local delivery,posted,7594
+E0025,2025-04-07,Local delivery,posted,16854
+E0026,2025-04-03,Local delivery,posted,6735
+E0027,2025-04-01,Local delivery,posted,16965
+E0028,2025-04-02,Local delivery,posted,15075
+E0029,2025-04-09,Local delivery,posted,11434
+E0030,2025-04-24,Local delivery,posted,10571
+E0031,2025-04-24,Local delivery,posted,13727
+E0032,2025-04-07,Local delivery,posted,13921
+E0033,2025-04-02,Local delivery,posted,16298
+E0034,2025-04-20,Local delivery,posted,9839
+E0035,2025-04-19,Local delivery,posted,16782
+E0036,2025-04-05,Local delivery,posted,14490
+E0037,2025-04-13,Local delivery,posted,12206
+E0038,2025-04-20,Local delivery,posted,9976
+E0039,2025-04-13,Local delivery,posted,9681
+E0040,2025-04-11,Local delivery,posted,15563
+E0041,2025-04-15,Local delivery,posted,14401
+E0042,2025-04-24,Local delivery,posted,12859
+E0043,2025-04-24,Local delivery,void,13018
+E0044,2025-04-13,Local delivery,posted,10210
+E0045,2025-04-20,Local delivery,posted,7507
+E0046,2025-04-15,Local delivery,posted,10544
+E0047,2025-04-18,Local delivery,posted,10240
+E0048,2025-04-11,Local delivery,posted,10986
+E0049,2025-04-05,Local delivery,posted,15010
+E0050,2025-04-05,Local delivery,posted,10775
+E0051,2025-04-21,Local delivery,posted,14178
+E0052,2025-04-15,Local delivery,posted,17928
+E0053,2025-04-02,Local delivery,posted,8481
+E0054,2025-04-13,Local delivery,posted,14674
+E0055,2025-04-20,Local delivery,posted,8432
+E0056,2025-04-16,Local delivery,posted,17758
+E0057,2025-04-02,Local delivery,posted,6514
+E0058,2025-04-10,Local delivery,posted,16518
+E0059,2025-04-05,Local delivery,posted,9606
+E0060,2025-04-23,Local delivery,posted,14663
+E0061,2025-04-16,Local delivery,posted,10942
+E0062,2025-04-14,Local delivery,posted,9432
+E0063,2025-04-09,Storage,posted,75855
+E0064,2025-04-16,Storage,posted,124140
+E0065,2025-04-18,Storage,posted,109122
+E0066,2025-04-18,Storage,posted,118896
+E0067,2025-04-04,Storage,posted,99891
+E0068,2025-04-23,Packaging,posted,20225
+E0069,2025-04-15,Packaging,posted,9221
+E0070,2025-04-15,Packaging,posted,22037
+E0071,2025-04-24,Packaging,posted,18888
+E0072,2025-04-05,Packaging,posted,12227
+E0073,2025-04-09,Packaging,posted,17759
+E0074,2025-04-16,Packaging,posted,17076
+E0075,2025-04-19,Packaging,posted,17212
+E0076,2025-04-19,Packaging,posted,16416
+E0077,2025-04-09,Packaging,posted,20022
+E0078,2025-04-16,Packaging,posted,18414
+E0079,2025-04-15,Packaging,posted,16956
+E0080,2025-04-05,Fulfillment,posted,14738
+E0081,2025-04-01,Fulfillment,posted,15937
+E0082,2025-04-24,Fulfillment,posted,15792
+E0083,2025-04-07,Fulfillment,posted,19827
+E0084,2025-04-05,Fulfillment,posted,16688
+E0085,2025-04-25,Fulfillment,posted,19049
+E0086,2025-04-09,Fulfillment,posted,25993
+E0087,2025-04-07,Fulfillment,posted,23581
+E0088,2025-04-02,Fulfillment,posted,15890
+E0089,2025-04-26,Fulfillment,void,28558
+E0090,2025-04-01,Fulfillment,posted,17666
+E0091,2025-04-04,Fulfillment,posted,19197
+E0092,2025-04-27,Fulfillment,posted,27015
+E0093,2025-04-28,Fulfillment,void,22291
+E0094,2025-04-08,Fulfillment,posted,29229
+E0095,2025-04-07,Fulfillment,posted,11770
+E0096,2025-04-03,Fulfillment,posted,22600
+E0097,2025-04-12,Fulfillment,posted,25105
+E0098,2025-04-23,Fulfillment,posted,15498
+E0099,2025-04-28,Fulfillment,posted,25181
+E0100,2025-04-26,Fulfillment,posted,25534
+E0101,2025-04-03,Fulfillment,posted,20623
+E0102,2025-04-08,Advertising,posted,12150
+E0103,2025-04-08,Advertising,posted,23900
+E0104,2025-04-05,Advertising,posted,13164
+E0105,2025-04-27,Advertising,posted,27728
+E0106,2025-04-04,Advertising,posted,18619
+E0107,2025-04-11,Advertising,posted,15647
+E0108,2025-04-08,Advertising,posted,20974
+E0109,2025-04-06,Advertising,posted,26268
+E0110,2025-04-11,Advertising,posted,18381
+E0111,2025-04-06,Advertising,posted,28077
+E0112,2025-04-16,Advertising,posted,15288
+E0113,2025-04-01,Advertising,posted,11819
+E0114,2025-04-14,Advertising,posted,17213
+E0115,2025-04-10,Advertising,posted,19031
+E0116,2025-04-12,Advertising,posted,25645
+E0117,2025-04-01,Advertising,posted,26424
+E0118,2025-04-23,Advertising,posted,20757
+E0119,2025-04-06,Advertising,posted,10482
+E0120,2025-04-05,Advertising,posted,26841
+E0121,2025-04-10,Advertising,posted,26542
+E0122,2025-04-06,Advertising,posted,11659
+E0123,2025-04-07,Advertising,posted,28836
+E0124,2025-04-05,Advertising,posted,28802
+E0125,2025-04-13,Advertising,posted,11822
+E0126,2025-04-10,Advertising,posted,10708
+E0127,2025-04-17,Advertising,posted,15541
+E0128,2025-04-15,Advertising,posted,14258
+E0129,2025-04-19,Advertising,posted,26974
+E0130,2025-04-16,Advertising,posted,14296
+E0131,2025-04-15,Advertising,posted,19010
+E0132,2025-04-13,Advertising,posted,26986
+E0133,2025-04-11,Software,posted,7717
+E0134,2025-04-22,Software,posted,10736
+E0135,2025-04-23,Software,posted,6024
+E0136,2025-04-11,Software,posted,4423
+E0137,2025-04-25,Software,posted,7278
+E0138,2025-04-09,Software,posted,12116
+E0139,2025-04-18,Return shipping,posted,3197
+E0140,2025-04-28,Return shipping,posted,2913
+E0141,2025-04-12,Return shipping,posted,3166
+E0142,2025-04-12,Return shipping,posted,1543
+E0143,2025-04-17,Return shipping,posted,1890
+E0144,2025-04-04,Return shipping,posted,2654
+E0145,2025-04-04,Return shipping,posted,1928
+E0146,2025-04-12,Return shipping,posted,3385
+E0147,2025-04-22,Return shipping,posted,2802
+E0148,2025-04-02,Return shipping,posted,1352
+E0149,2025-04-26,Return shipping,posted,3516
+E0150,2025-04-12,Return shipping,posted,2411
+E0151,2025-04-06,Return shipping,posted,3082
+E0152,2025-04-07,Return shipping,posted,1444
+E0153,2025-04-12,Return shipping,posted,3251
+E0154,2025-04-10,Return shipping,posted,1315
+E0155,2025-04-03,Return shipping,posted,1937
+E0156,2025-04-21,Return shipping,posted,2300
+E0157,2025-04-07,Return shipping,posted,2253
+E0158,2025-04-27,Return shipping,posted,2104
+E0159,2025-04-24,Return shipping,posted,1668
+E0160,2025-04-02,Return shipping,posted,3513
+E0161,2025-04-10,Return shipping,posted,3247
+E0162,2025-04-27,Return shipping,posted,3163
+E0163,2025-04-19,Return shipping,posted,2757
+E0164,2025-04-20,Return shipping,posted,2427
+E0165,2025-04-22,Supplies,posted,4696
+E0166,2025-04-19,Supplies,posted,5016
+E0167,2025-04-25,Supplies,posted,2167
+E0168,2025-04-10,Supplies,posted,4181
+E0169,2025-04-17,Supplies,posted,3898
+E0170,2025-04-01,Supplies,posted,5629
+E0171,2025-04-16,Supplies,posted,4313
+E0172,2025-04-17,Supplies,void,4372
+E0173,2025-04-12,Supplies,posted,5362
+E0174,2025-05-13,International freight,posted,134905
+E0175,2025-05-17,International freight,posted,192420
+E0176,2025-05-14,International freight,posted,133254
+E0177,2025-05-23,International freight,posted,103620
+E0178,2025-05-18,International freight,posted,83431
+E0179,2025-05-27,International freight,posted,161708
+E0180,2025-05-25,Customs brokerage,posted,36654
+E0181,2025-05-17,Customs brokerage,posted,40658
+E0182,2025-05-27,Local delivery,posted,6774
+E0183,2025-05-18,Local delivery,posted,15062
+E0184,2025-05-09,Local delivery,posted,15299
+E0185,2025-05-16,Local delivery,posted,17416
+E0186,2025-05-12,Local delivery,posted,6238
+E0187,2025-05-20,Local delivery,posted,12167
+E0188,2025-05-09,Local delivery,posted,15631
+E0189,2025-05-23,Local delivery,posted,10627
+E0190,2025-05-06,Local delivery,posted,9211
+E0191,2025-05-17,Local delivery,posted,10260
+E0192,2025-05-02,Local delivery,posted,11765
+E0193,2025-05-05,Local delivery,posted,14085
+E0194,2025-05-07,Local delivery,posted,11859
+E0195,2025-05-23,Local delivery,posted,16014
+E0196,2025-05-11,Local delivery,posted,11277
+E0197,2025-05-03,Local delivery,posted,7502
+E0198,2025-05-10,Local delivery,posted,17415
+E0199,2025-05-24,Local delivery,posted,12002
+E0200,2025-05-12,Local delivery,posted,14118
+E0201,2025-05-28,Local delivery,posted,9446
+E0202,2025-05-08,Local delivery,posted,12744
+E0203,2025-05-23,Local delivery,posted,14497
+E0204,2025-05-10,Local delivery,posted,8078
+E0205,2025-05-01,Local delivery,posted,11880
+E0206,2025-05-03,Local delivery,posted,10862
+E0207,2025-05-19,Local delivery,posted,17139
+E0208,2025-05-23,Local delivery,posted,8274
+E0209,2025-05-22,Local delivery,posted,16677
+E0210,2025-05-08,Local delivery,posted,14249
+E0211,2025-05-01,Local delivery,posted,6692
+E0212,2025-05-04,Local delivery,posted,15972
+E0213,2025-05-15,Local delivery,posted,11423
+E0214,2025-05-26,Local delivery,posted,15504
+E0215,2025-05-07,Local delivery,posted,7776
+E0216,2025-05-13,Local delivery,posted,9399
+E0217,2025-05-27,Local delivery,posted,18026
+E0218,2025-05-25,Local delivery,posted,18304
+E0219,2025-05-24,Local delivery,posted,13689
+E0220,2025-05-17,Local delivery,posted,17944
+E0221,2025-05-02,Local delivery,posted,13832
+E0222,2025-05-12,Local delivery,posted,8274
+E0223,2025-05-25,Local delivery,posted,12957
+E0224,2025-05-06,Local delivery,void,12204
+E0225,2025-05-19,Local delivery,posted,17110
+E0226,2025-05-14,Local delivery,posted,17350
+E0227,2025-05-16,Local delivery,posted,9787
+E0228,2025-05-28,Local delivery,posted,6201
+E0229,2025-05-21,Local delivery,void,10412
+E0230,2025-05-22,Local delivery,posted,14573
+E0231,2025-05-09,Local delivery,posted,6331
+E0232,2025-05-11,Local delivery,posted,17943
+E0233,2025-05-16,Local delivery,posted,18191
+E0234,2025-05-15,Local delivery,posted,13084
+E0235,2025-05-01,Storage,posted,50976
+E0236,2025-05-15,Storage,posted,121582
+E0237,2025-05-27,Packaging,posted,8089
+E0238,2025-05-07,Packaging,posted,16019
+E0239,2025-05-18,Packaging,posted,18585
+E0240,2025-05-16,Packaging,posted,20242
+E0241,2025-05-04,Packaging,posted,14894
+E0242,2025-05-27,Packaging,posted,8039
+E0243,2025-05-08,Packaging,posted,12033
+E0244,2025-05-26,Packaging,posted,22251
+E0245,2025-05-18,Packaging,posted,21818
+E0246,2025-05-09,Packaging,posted,8653
+E0247,2025-05-03,Fulfillment,posted,21825
+E0248,2025-05-19,Fulfillment,posted,15400
+E0249,2025-05-13,Fulfillment,posted,24135
+E0250,2025-05-01,Fulfillment,posted,19834
+E0251,2025-05-13,Fulfillment,posted,17949
+E0252,2025-05-24,Fulfillment,posted,11304
+E0253,2025-05-17,Fulfillment,posted,13616
+E0254,2025-05-02,Fulfillment,posted,12993
+E0255,2025-05-10,Fulfillment,posted,10985
+E0256,2025-05-07,Fulfillment,posted,26549
+E0257,2025-05-25,Fulfillment,posted,24120
+E0258,2025-05-22,Fulfillment,posted,10317
+E0259,2025-05-26,Fulfillment,posted,17314
+E0260,2025-05-27,Fulfillment,posted,18437
+E0261,2025-05-28,Fulfillment,posted,13773
+E0262,2025-05-28,Fulfillment,posted,15685
+E0263,2025-05-04,Fulfillment,posted,10793
+E0264,2025-05-11,Fulfillment,posted,22303
+E0265,2025-05-15,Fulfillment,posted,28234
+E0266,2025-05-05,Fulfillment,posted,22332
+E0267,2025-05-04,Fulfillment,posted,28491
+E0268,2025-05-25,Fulfillment,posted,9999
+E0269,2025-05-25,Advertising,posted,28071
+E0270,2025-05-19,Advertising,posted,23605
+E0271,2025-05-26,Advertising,posted,23484
+E0272,2025-05-21,Advertising,posted,21557
+E0273,2025-05-06,Advertising,posted,10495
+E0274,2025-05-13,Advertising,posted,23963
+E0275,2025-05-01,Advertising,posted,18910
+E0276,2025-05-24,Advertising,posted,28853
+E0277,2025-05-25,Advertising,posted,28504
+E0278,2025-05-15,Advertising,posted,20231
+E0279,2025-05-21,Advertising,posted,25288
+E0280,2025-05-01,Advertising,posted,29301
+E0281,2025-05-17,Advertising,posted,21045
+E0282,2025-05-24,Advertising,posted,11708
+E0283,2025-05-20,Advertising,void,22850
+E0284,2025-05-06,Advertising,posted,11179
+E0285,2025-05-09,Advertising,posted,29408
+E0286,2025-05-21,Advertising,posted,19280
+E0287,2025-05-21,Advertising,posted,15504
+E0288,2025-05-25,Advertising,posted,26307
+E0289,2025-05-07,Advertising,posted,23867
+E0290,2025-05-21,Advertising,posted,15166
+E0291,2025-05-05,Advertising,posted,29515
+E0292,2025-05-01,Advertising,posted,13342
+E0293,2025-05-04,Advertising,posted,28763
+E0294,2025-05-14,Advertising,posted,20400
+E0295,2025-05-07,Advertising,posted,15604
+E0296,2025-05-01,Advertising,posted,28397
+E0297,2025-05-13,Advertising,posted,28538
+E0298,2025-05-05,Advertising,posted,26547
+E0299,2025-05-13,Advertising,posted,19931
+E0300,2025-05-18,Advertising,posted,10594
+E0301,2025-05-19,Advertising,posted,28830
+E0302,2025-05-03,Advertising,posted,12908
+E0303,2025-05-22,Software,posted,5430
+E0304,2025-05-15,Software,posted,10213
+E0305,2025-05-08,Software,posted,8089
+E0306,2025-05-05,Software,posted,10900
+E0307,2025-05-09,Software,posted,5663
+E0308,2025-05-20,Software,posted,10674
+E0309,2025-05-21,Software,posted,5072
+E0310,2025-05-12,Software,posted,7954
+E0311,2025-05-13,Software,posted,9384
+E0312,2025-05-11,Return shipping,posted,2633
+E0313,2025-05-26,Return shipping,posted,1398
+E0314,2025-05-01,Return shipping,posted,2339
+E0315,2025-05-20,Return shipping,posted,2246
+E0316,2025-05-11,Return shipping,posted,1853
+E0317,2025-05-22,Return shipping,posted,2340
+E0318,2025-05-02,Return shipping,posted,1675
+E0319,2025-05-08,Return shipping,void,1503
+E0320,2025-05-09,Return shipping,posted,3023
+E0321,2025-05-22,Return shipping,posted,2722
+E0322,2025-05-25,Return shipping,posted,2383
+E0323,2025-05-01,Return shipping,posted,2455
+E0324,2025-05-17,Return shipping,posted,2867
+E0325,2025-05-18,Return shipping,posted,3150
+E0326,2025-05-08,Return shipping,posted,3334
+E0327,2025-05-17,Return shipping,posted,3399
+E0328,2025-05-08,Return shipping,posted,1774
+E0329,2025-05-25,Return shipping,posted,1596
+E0330,2025-05-26,Return shipping,posted,2435
+E0331,2025-05-16,Return shipping,posted,3353
+E0332,2025-05-07,Return shipping,posted,3444
+E0333,2025-05-28,Return shipping,posted,1244
+E0334,2025-05-28,Return shipping,posted,3379
+E0335,2025-05-01,Return shipping,posted,1775
+E0336,2025-05-05,Return shipping,posted,2141
+E0337,2025-05-25,Return shipping,posted,2102
+E0338,2025-05-14,Return shipping,posted,2241
+E0339,2025-05-26,Supplies,posted,2683
+E0340,2025-05-22,Supplies,posted,6122
+E0341,2025-05-15,Supplies,posted,5732
+E0342,2025-05-11,Supplies,posted,2216
+E0343,2025-05-04,Supplies,posted,4264
+E0344,2025-05-15,Supplies,posted,2094
+E0345,2025-05-06,Supplies,posted,4497
+E0346,2025-05-23,Supplies,posted,5855
+E0347,2025-05-17,Supplies,posted,3200
+E0348,2025-05-05,Supplies,posted,6128
+E0349,2025-05-24,Supplies,posted,5497
+E0350,2025-05-05,Supplies,posted,4007

@@ -1,0 +1,7 @@
+"Step","Women","Excluded_at_step"
+"Original baseline cohort",3302,NA
+"Baseline medication reported No",3191,111
+"Also complete baseline covariates",3081,110
+"Also seven valid outcomes and times",978,2103
+"Also no reported use at selected visits",924,54
+"Also no unknown medication records",920,4

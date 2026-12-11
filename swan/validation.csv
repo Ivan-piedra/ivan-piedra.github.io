@@ -1,0 +1,6 @@
+"Check","Passed"
+"920 women, 6440 observations",TRUE
+"Seven chronological visits each",TRUE
+"Independent raw-data rebuild",TRUE
+"Full-rank mean model",TRUE
+"Second optimizer agrees",TRUE

@@ -1,0 +1,4 @@
+model,tn,fp,fn,tp,roc_auc,average_precision
+Logistic regression,219,105,27,77,0.742,0.525
+XGBoost,225,99,37,67,0.723,0.529
+Random forest,249,75,43,61,0.728,0.493

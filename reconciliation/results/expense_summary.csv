@@ -1,0 +1,21 @@
+period_id,category,bills,cost_cents
+2025-04,Local delivery,51,659118
+2025-04,Advertising,31,613842
+2025-04,International freight,3,537334
+2025-04,Storage,5,527904
+2025-04,Fulfillment,20,406913
+2025-04,Packaging,12,206453
+2025-04,Customs brokerage,4,136402
+2025-04,Return shipping,26,65218
+2025-04,Software,6,48294
+2025-04,Supplies,8,35262
+2025-05,International freight,6,809338
+2025-05,Advertising,33,719095
+2025-05,Local delivery,51,648930
+2025-05,Fulfillment,22,396388
+2025-05,Storage,2,172558
+2025-05,Packaging,10,150623
+2025-05,Customs brokerage,2,77312
+2025-05,Software,9,73379
+2025-05,Return shipping,26,63301
+2025-05,Supplies,12,52295

@@ -1,0 +1,30 @@
+period_id,lag_days,kind,ref_id,order_id,activity_on,last_seen,ledger_rows,expected_cents,observed_cents,gap_cents,reason,movement,next_check
+2025-04,3,sale,S1165,S1165,2025-04-29,2025-04-29,0,23900,0,-23900,no posting,still open,Check next statement and transaction status
+2025-04,3,sale,S2240,S2240,2025-04-18,2025-04-18,0,11950,0,-11950,no posting,still open,Check next statement and transaction status
+2025-04,3,sale,S2742,S2742,2025-04-04,2025-04-04,0,5645,0,-5645,no posting,still open,Check next statement and transaction status
+2025-04,3,sale,U7001,U7001,2025-04-10,2025-04-10,1,0,5195,5195,unlinked,still open,Trace original order and external reference
+2025-04,3,sale,S2477,S2477,2025-04-26,2025-04-26,0,2490,0,-2490,no posting,still open,Check next statement and transaction status
+2025-04,3,sale,U7000,U7000,2025-04-09,2025-04-09,1,0,2320,2320,unlinked,still open,Trace original order and external reference
+2025-04,3,refund,R0196,S1827,2025-04-23,2025-04-23,0,-1595,0,1595,no posting,still open,Check next statement and transaction status
+2025-04,3,sale,S2444,S2444,2025-04-22,2025-04-22,1,5475,6225,750,amount mismatch,still open,Compare order total with capture receipt
+2025-04,3,sale,S2994,S2994,2025-04-02,2025-04-02,1,6950,7700,750,amount mismatch,still open,Compare order total with capture receipt
+2025-04,3,refund,R0242,S2168,2025-04-30,2025-04-30,0,-495,0,495,no posting,still open,Check next statement and transaction status
+2025-04,3,sale,S1002,S1002,2025-04-16,2025-04-16,1,8500,8100,-400,amount mismatch,still open,Compare order total with capture receipt
+2025-04,3,sale,S1838,S1838,2025-04-24,2025-04-24,1,24595,24295,-300,amount mismatch,still open,Compare order total with capture receipt
+2025-05,3,sale,S1959,S1959,2025-05-10,2025-05-10,0,23900,0,-23900,no posting,still open,Check next statement and transaction status
+2025-05,3,sale,S1479,S1479,2025-05-25,2025-05-25,0,14595,0,-14595,no posting,still open,Check next statement and transaction status
+2025-05,3,sale,U7002,U7002,2025-05-11,2025-05-11,1,0,4800,4800,unlinked,still open,Trace original order and external reference
+2025-05,3,sale,S1005,S1005,2025-05-30,2025-06-02,2,4590,9180,4590,amount mismatch,new,Verify separate captures against the order
+2025-05,3,sale,S2810,S2810,2025-05-24,2025-05-24,0,4195,0,-4195,no posting,still open,Check next statement and transaction status
+2025-05,3,sale,U7003,U7003,2025-05-12,2025-05-12,1,0,1749,1749,unlinked,still open,Trace original order and external reference
+2025-05,3,refund,R0169,S1531,2025-05-31,2025-05-31,0,-1595,0,1595,no posting,still open,Check next statement and transaction status
+2025-05,3,sale,S3023,S3023,2025-05-31,2025-06-03,1,3885,2331,-1554,amount mismatch,still open,Compare order total with capture receipt
+2025-05,3,sale,S2160,S2160,2025-05-11,2025-05-11,0,1299,0,-1299,no posting,still open,Check next statement and transaction status
+2025-05,3,refund,R0269,S2480,2025-05-19,2025-05-19,0,-1009,0,1009,no posting,still open,Check next statement and transaction status
+2025-05,3,sale,S1084,S1084,2025-05-18,2025-05-18,1,4693,5443,750,amount mismatch,still open,Compare order total with capture receipt
+2025-05,3,sale,S2479,S2479,2025-05-27,2025-05-27,1,5445,4750,-695,amount mismatch,still open,Compare order total with capture receipt
+2025-05,3,sale,S1670,S1670,2025-05-28,2025-05-28,1,1299,1799,500,amount mismatch,still open,Compare order total with capture receipt
+2025-05,3,sale,S1676,S1676,2025-05-26,2025-05-26,1,11950,12450,500,amount mismatch,still open,Compare order total with capture receipt
+2025-05,3,sale,S1466,S1466,2025-05-26,2025-05-26,1,4950,4455,-495,amount mismatch,still open,Compare order total with capture receipt
+2025-05,3,sale,S2764,S2764,2025-05-09,2025-05-09,1,5997,5502,-495,amount mismatch,still open,Compare order total with capture receipt
+2025-05,3,refund,R101,S1002,2025-05-01,2025-05-01,1,-900,-500,400,amount mismatch,still open,Compare refund receipt with posted credit

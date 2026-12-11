@@ -1,0 +1,897 @@
+form_id,item,stars
+S001,Professionalism,4
+S001,Attitude,5
+S001,Initiative,4
+S001,Task completion,4
+S001,Privacy,5
+S001,Punctuality,
+S001,Safety,2
+S001,Issue reporting,2
+S002,Professionalism,5
+S002,Attitude,5
+S002,Initiative,4
+S002,Task completion,5
+S002,Privacy,
+S002,Punctuality,3
+S002,Safety,5
+S002,Issue reporting,4
+S003,Professionalism,5
+S003,Attitude,4
+S003,Initiative,
+S003,Task completion,1
+S003,Privacy,4
+S003,Punctuality,5
+S003,Safety,
+S003,Issue reporting,5
+S004,Professionalism,
+S004,Attitude,2
+S004,Initiative,
+S004,Task completion,2
+S004,Privacy,4
+S004,Punctuality,1
+S004,Safety,4
+S004,Issue reporting,1
+S005,Professionalism,5
+S005,Attitude,4
+S005,Initiative,2
+S005,Task completion,1
+S005,Privacy,3
+S005,Punctuality,
+S005,Safety,
+S005,Issue reporting,
+S006,Professionalism,4
+S006,Attitude,4
+S006,Initiative,
+S006,Task completion,4
+S006,Privacy,5
+S006,Punctuality,5
+S006,Safety,5
+S006,Issue reporting,
+S007,Professionalism,4
+S007,Attitude,1
+S007,Initiative,
+S007,Task completion,5
+S007,Privacy,2
+S007,Punctuality,1
+S007,Safety,4
+S007,Issue reporting,2
+S008,Professionalism,1
+S008,Attitude,5
+S008,Initiative,3
+S008,Task completion,5
+S008,Privacy,5
+S008,Punctuality,4
+S008,Safety,4
+S008,Issue reporting,1
+S009,Professionalism,5
+S009,Attitude,3
+S009,Initiative,4
+S009,Task completion,4
+S009,Privacy,2
+S009,Punctuality,5
+S009,Safety,5
+S009,Issue reporting,
+S010,Professionalism,5
+S010,Attitude,4
+S010,Initiative,5
+S010,Task completion,5
+S010,Privacy,4
+S010,Punctuality,4
+S010,Safety,5
+S010,Issue reporting,
+S011,Professionalism,5
+S011,Attitude,4
+S011,Initiative,4
+S011,Task completion,4
+S011,Privacy,5
+S011,Punctuality,4
+S011,Safety,
+S011,Issue reporting,5
+S012,Professionalism,
+S012,Attitude,5
+S012,Initiative,
+S012,Task completion,5
+S012,Privacy,5
+S012,Punctuality,4
+S012,Safety,2
+S012,Issue reporting,4
+S013,Professionalism,5
+S013,Attitude,5
+S013,Initiative,
+S013,Task completion,5
+S013,Privacy,5
+S013,Punctuality,5
+S013,Safety,
+S013,Issue reporting,4
+S014,Professionalism,4
+S014,Attitude,2
+S014,Initiative,5
+S014,Task completion,1
+S014,Privacy,4
+S014,Punctuality,
+S014,Safety,4
+S014,Issue reporting,1
+S015,Professionalism,5
+S015,Attitude,4
+S015,Initiative,5
+S015,Task completion,5
+S015,Privacy,5
+S015,Punctuality,4
+S015,Safety,1
+S015,Issue reporting,2
+S016,Professionalism,5
+S016,Attitude,
+S016,Initiative,
+S016,Task completion,
+S016,Privacy,5
+S016,Punctuality,5
+S016,Safety,5
+S016,Issue reporting,
+S017,Professionalism,5
+S017,Attitude,1
+S017,Initiative,
+S017,Task completion,5
+S017,Privacy,1
+S017,Punctuality,
+S017,Safety,4
+S017,Issue reporting,
+S018,Professionalism,5
+S018,Attitude,5
+S018,Initiative,2
+S018,Task completion,4
+S018,Privacy,
+S018,Punctuality,4
+S018,Safety,5
+S018,Issue reporting,5
+S019,Professionalism,4
+S019,Attitude,2
+S019,Initiative,4
+S019,Task completion,5
+S019,Privacy,2
+S019,Punctuality,4
+S019,Safety,4
+S019,Issue reporting,
+S020,Professionalism,4
+S020,Attitude,4
+S020,Initiative,
+S020,Task completion,5
+S020,Privacy,2
+S020,Punctuality,5
+S020,Safety,5
+S020,Issue reporting,
+S021,Professionalism,5
+S021,Attitude,4
+S021,Initiative,5
+S021,Task completion,
+S021,Privacy,
+S021,Punctuality,4
+S021,Safety,
+S021,Issue reporting,
+S022,Professionalism,5
+S022,Attitude,5
+S022,Initiative,1
+S022,Task completion,4
+S022,Privacy,4
+S022,Punctuality,5
+S022,Safety,
+S022,Issue reporting,
+S023,Professionalism,5
+S023,Attitude,5
+S023,Initiative,4
+S023,Task completion,
+S023,Privacy,5
+S023,Punctuality,5
+S023,Safety,
+S023,Issue reporting,
+S024,Professionalism,4
+S024,Attitude,5
+S024,Initiative,5
+S024,Task completion,5
+S024,Privacy,4
+S024,Punctuality,4
+S024,Safety,
+S024,Issue reporting,2
+S025,Professionalism,5
+S025,Attitude,2
+S025,Initiative,5
+S025,Task completion,5
+S025,Privacy,5
+S025,Punctuality,4
+S025,Safety,4
+S025,Issue reporting,
+S026,Professionalism,5
+S026,Attitude,5
+S026,Initiative,5
+S026,Task completion,5
+S026,Privacy,
+S026,Punctuality,5
+S026,Safety,2
+S026,Issue reporting,5
+S027,Professionalism,
+S027,Attitude,5
+S027,Initiative,5
+S027,Task completion,4
+S027,Privacy,4
+S027,Punctuality,4
+S027,Safety,4
+S027,Issue reporting,4
+S028,Professionalism,
+S028,Attitude,5
+S028,Initiative,4
+S028,Task completion,5
+S028,Privacy,4
+S028,Punctuality,
+S028,Safety,
+S028,Issue reporting,
+S029,Professionalism,4
+S029,Attitude,5
+S029,Initiative,4
+S029,Task completion,1
+S029,Privacy,5
+S029,Punctuality,4
+S029,Safety,5
+S029,Issue reporting,5
+S030,Professionalism,5
+S030,Attitude,4
+S030,Initiative,5
+S030,Task completion,4
+S030,Privacy,5
+S030,Punctuality,1
+S030,Safety,5
+S030,Issue reporting,
+S031,Professionalism,4
+S031,Attitude,5
+S031,Initiative,5
+S031,Task completion,4
+S031,Privacy,2
+S031,Punctuality,3
+S031,Safety,
+S031,Issue reporting,
+S032,Professionalism,4
+S032,Attitude,5
+S032,Initiative,5
+S032,Task completion,4
+S032,Privacy,5
+S032,Punctuality,2
+S032,Safety,5
+S032,Issue reporting,2
+S033,Professionalism,5
+S033,Attitude,2
+S033,Initiative,1
+S033,Task completion,4
+S033,Privacy,4
+S033,Punctuality,5
+S033,Safety,5
+S033,Issue reporting,4
+S034,Professionalism,4
+S034,Attitude,5
+S034,Initiative,4
+S034,Task completion,3
+S034,Privacy,5
+S034,Punctuality,4
+S034,Safety,4
+S034,Issue reporting,
+S035,Professionalism,5
+S035,Attitude,1
+S035,Initiative,5
+S035,Task completion,5
+S035,Privacy,2
+S035,Punctuality,4
+S035,Safety,1
+S035,Issue reporting,4
+S036,Professionalism,5
+S036,Attitude,4
+S036,Initiative,5
+S036,Task completion,4
+S036,Privacy,
+S036,Punctuality,4
+S036,Safety,5
+S036,Issue reporting,
+S037,Professionalism,3
+S037,Attitude,2
+S037,Initiative,4
+S037,Task completion,5
+S037,Privacy,4
+S037,Punctuality,4
+S037,Safety,1
+S037,Issue reporting,5
+S038,Professionalism,4
+S038,Attitude,4
+S038,Initiative,4
+S038,Task completion,3
+S038,Privacy,
+S038,Punctuality,5
+S038,Safety,5
+S038,Issue reporting,
+S039,Professionalism,
+S039,Attitude,5
+S039,Initiative,3
+S039,Task completion,5
+S039,Privacy,3
+S039,Punctuality,
+S039,Safety,1
+S039,Issue reporting,1
+S040,Professionalism,4
+S040,Attitude,5
+S040,Initiative,5
+S040,Task completion,3
+S040,Privacy,5
+S040,Punctuality,5
+S040,Safety,4
+S040,Issue reporting,
+S041,Professionalism,4
+S041,Attitude,4
+S041,Initiative,4
+S041,Task completion,2
+S041,Privacy,
+S041,Punctuality,5
+S041,Safety,1
+S041,Issue reporting,
+S042,Professionalism,4
+S042,Attitude,
+S042,Initiative,5
+S042,Task completion,
+S042,Privacy,1
+S042,Punctuality,4
+S042,Safety,
+S042,Issue reporting,
+S043,Professionalism,4
+S043,Attitude,2
+S043,Initiative,3
+S043,Task completion,5
+S043,Privacy,5
+S043,Punctuality,4
+S043,Safety,5
+S043,Issue reporting,
+S044,Professionalism,4
+S044,Attitude,2
+S044,Initiative,
+S044,Task completion,5
+S044,Privacy,5
+S044,Punctuality,5
+S044,Safety,4
+S044,Issue reporting,1
+S045,Professionalism,
+S045,Attitude,4
+S045,Initiative,5
+S045,Task completion,5
+S045,Privacy,2
+S045,Punctuality,4
+S045,Safety,1
+S045,Issue reporting,4
+S046,Professionalism,4
+S046,Attitude,2
+S046,Initiative,4
+S046,Task completion,
+S046,Privacy,5
+S046,Punctuality,5
+S046,Safety,
+S046,Issue reporting,
+S047,Professionalism,4
+S047,Attitude,5
+S047,Initiative,5
+S047,Task completion,5
+S047,Privacy,5
+S047,Punctuality,5
+S047,Safety,5
+S047,Issue reporting,4
+S048,Professionalism,4
+S048,Attitude,5
+S048,Initiative,
+S048,Task completion,1
+S048,Privacy,
+S048,Punctuality,5
+S048,Safety,4
+S048,Issue reporting,
+S049,Professionalism,
+S049,Attitude,5
+S049,Initiative,5
+S049,Task completion,
+S049,Privacy,4
+S049,Punctuality,
+S049,Safety,4
+S049,Issue reporting,
+S050,Professionalism,5
+S050,Attitude,4
+S050,Initiative,5
+S050,Task completion,5
+S050,Privacy,4
+S050,Punctuality,
+S050,Safety,4
+S050,Issue reporting,
+S051,Professionalism,5
+S051,Attitude,1
+S051,Initiative,
+S051,Task completion,
+S051,Privacy,4
+S051,Punctuality,5
+S051,Safety,1
+S051,Issue reporting,5
+S052,Professionalism,5
+S052,Attitude,5
+S052,Initiative,5
+S052,Task completion,1
+S052,Privacy,4
+S052,Punctuality,4
+S052,Safety,
+S052,Issue reporting,2
+S053,Professionalism,
+S053,Attitude,4
+S053,Initiative,1
+S053,Task completion,4
+S053,Privacy,4
+S053,Punctuality,1
+S053,Safety,5
+S053,Issue reporting,5
+S054,Professionalism,4
+S054,Attitude,5
+S054,Initiative,4
+S054,Task completion,1
+S054,Privacy,
+S054,Punctuality,
+S054,Safety,5
+S054,Issue reporting,
+S055,Professionalism,5
+S055,Attitude,4
+S055,Initiative,5
+S055,Task completion,
+S055,Privacy,
+S055,Punctuality,
+S055,Safety,4
+S055,Issue reporting,4
+S056,Professionalism,5
+S056,Attitude,3
+S056,Initiative,5
+S056,Task completion,5
+S056,Privacy,1
+S056,Punctuality,5
+S056,Safety,2
+S056,Issue reporting,
+S057,Professionalism,5
+S057,Attitude,3
+S057,Initiative,
+S057,Task completion,4
+S057,Privacy,3
+S057,Punctuality,
+S057,Safety,5
+S057,Issue reporting,
+S058,Professionalism,3
+S058,Attitude,4
+S058,Initiative,
+S058,Task completion,4
+S058,Privacy,5
+S058,Punctuality,4
+S058,Safety,3
+S058,Issue reporting,4
+S059,Professionalism,5
+S059,Attitude,5
+S059,Initiative,
+S059,Task completion,4
+S059,Privacy,5
+S059,Punctuality,4
+S059,Safety,5
+S059,Issue reporting,
+S060,Professionalism,4
+S060,Attitude,5
+S060,Initiative,
+S060,Task completion,4
+S060,Privacy,4
+S060,Punctuality,
+S060,Safety,4
+S060,Issue reporting,2
+S061,Professionalism,4
+S061,Attitude,5
+S061,Initiative,5
+S061,Task completion,5
+S061,Privacy,
+S061,Punctuality,
+S061,Safety,
+S061,Issue reporting,
+S062,Professionalism,2
+S062,Attitude,4
+S062,Initiative,4
+S062,Task completion,4
+S062,Privacy,4
+S062,Punctuality,
+S062,Safety,
+S062,Issue reporting,5
+S063,Professionalism,4
+S063,Attitude,5
+S063,Initiative,4
+S063,Task completion,2
+S063,Privacy,4
+S063,Punctuality,4
+S063,Safety,4
+S063,Issue reporting,4
+S064,Professionalism,
+S064,Attitude,5
+S064,Initiative,5
+S064,Task completion,
+S064,Privacy,4
+S064,Punctuality,4
+S064,Safety,4
+S064,Issue reporting,
+S065,Professionalism,4
+S065,Attitude,4
+S065,Initiative,2
+S065,Task completion,5
+S065,Privacy,3
+S065,Punctuality,
+S065,Safety,3
+S065,Issue reporting,
+S066,Professionalism,4
+S066,Attitude,4
+S066,Initiative,
+S066,Task completion,4
+S066,Privacy,
+S066,Punctuality,3
+S066,Safety,
+S066,Issue reporting,2
+S067,Professionalism,4
+S067,Attitude,5
+S067,Initiative,4
+S067,Task completion,4
+S067,Privacy,1
+S067,Punctuality,2
+S067,Safety,4
+S067,Issue reporting,
+S068,Professionalism,3
+S068,Attitude,5
+S068,Initiative,4
+S068,Task completion,5
+S068,Privacy,4
+S068,Punctuality,
+S068,Safety,4
+S068,Issue reporting,
+S069,Professionalism,3
+S069,Attitude,4
+S069,Initiative,3
+S069,Task completion,5
+S069,Privacy,5
+S069,Punctuality,
+S069,Safety,5
+S069,Issue reporting,
+S070,Professionalism,5
+S070,Attitude,
+S070,Initiative,
+S070,Task completion,5
+S070,Privacy,4
+S070,Punctuality,4
+S070,Safety,5
+S070,Issue reporting,5
+S071,Professionalism,4
+S071,Attitude,4
+S071,Initiative,1
+S071,Task completion,2
+S071,Privacy,
+S071,Punctuality,5
+S071,Safety,
+S071,Issue reporting,
+S072,Professionalism,4
+S072,Attitude,5
+S072,Initiative,5
+S072,Task completion,4
+S072,Privacy,4
+S072,Punctuality,
+S072,Safety,4
+S072,Issue reporting,2
+S073,Professionalism,4
+S073,Attitude,4
+S073,Initiative,2
+S073,Task completion,2
+S073,Privacy,5
+S073,Punctuality,
+S073,Safety,
+S073,Issue reporting,
+S074,Professionalism,
+S074,Attitude,4
+S074,Initiative,4
+S074,Task completion,5
+S074,Privacy,5
+S074,Punctuality,4
+S074,Safety,1
+S074,Issue reporting,
+S075,Professionalism,4
+S075,Attitude,4
+S075,Initiative,3
+S075,Task completion,3
+S075,Privacy,5
+S075,Punctuality,5
+S075,Safety,4
+S075,Issue reporting,
+S076,Professionalism,1
+S076,Attitude,3
+S076,Initiative,
+S076,Task completion,4
+S076,Privacy,
+S076,Punctuality,4
+S076,Safety,
+S076,Issue reporting,3
+S077,Professionalism,4
+S077,Attitude,3
+S077,Initiative,5
+S077,Task completion,5
+S077,Privacy,4
+S077,Punctuality,3
+S077,Safety,5
+S077,Issue reporting,
+S078,Professionalism,4
+S078,Attitude,5
+S078,Initiative,3
+S078,Task completion,3
+S078,Privacy,2
+S078,Punctuality,5
+S078,Safety,5
+S078,Issue reporting,4
+S079,Professionalism,3
+S079,Attitude,
+S079,Initiative,4
+S079,Task completion,4
+S079,Privacy,5
+S079,Punctuality,2
+S079,Safety,4
+S079,Issue reporting,5
+S080,Professionalism,4
+S080,Attitude,5
+S080,Initiative,5
+S080,Task completion,5
+S080,Privacy,5
+S080,Punctuality,5
+S080,Safety,
+S080,Issue reporting,4
+S081,Professionalism,2
+S081,Attitude,4
+S081,Initiative,
+S081,Task completion,4
+S081,Privacy,4
+S081,Punctuality,
+S081,Safety,1
+S081,Issue reporting,1
+S082,Professionalism,
+S082,Attitude,
+S082,Initiative,1
+S082,Task completion,4
+S082,Privacy,2
+S082,Punctuality,4
+S082,Safety,4
+S082,Issue reporting,2
+S083,Professionalism,4
+S083,Attitude,3
+S083,Initiative,3
+S083,Task completion,
+S083,Privacy,1
+S083,Punctuality,3
+S083,Safety,2
+S083,Issue reporting,
+S084,Professionalism,4
+S084,Attitude,2
+S084,Initiative,1
+S084,Task completion,2
+S084,Privacy,
+S084,Punctuality,5
+S084,Safety,4
+S084,Issue reporting,5
+S085,Professionalism,
+S085,Attitude,4
+S085,Initiative,2
+S085,Task completion,
+S085,Privacy,5
+S085,Punctuality,4
+S085,Safety,1
+S085,Issue reporting,
+S086,Professionalism,2
+S086,Attitude,
+S086,Initiative,
+S086,Task completion,3
+S086,Privacy,4
+S086,Punctuality,5
+S086,Safety,4
+S086,Issue reporting,
+S087,Professionalism,4
+S087,Attitude,4
+S087,Initiative,5
+S087,Task completion,
+S087,Privacy,5
+S087,Punctuality,3
+S087,Safety,5
+S087,Issue reporting,2
+S088,Professionalism,4
+S088,Attitude,4
+S088,Initiative,
+S088,Task completion,4
+S088,Privacy,4
+S088,Punctuality,5
+S088,Safety,
+S088,Issue reporting,5
+S089,Professionalism,1
+S089,Attitude,4
+S089,Initiative,5
+S089,Task completion,5
+S089,Privacy,
+S089,Punctuality,3
+S089,Safety,5
+S089,Issue reporting,
+S090,Professionalism,5
+S090,Attitude,5
+S090,Initiative,
+S090,Task completion,4
+S090,Privacy,4
+S090,Punctuality,4
+S090,Safety,5
+S090,Issue reporting,4
+S091,Professionalism,5
+S091,Attitude,4
+S091,Initiative,5
+S091,Task completion,5
+S091,Privacy,5
+S091,Punctuality,5
+S091,Safety,4
+S091,Issue reporting,5
+S092,Professionalism,5
+S092,Attitude,4
+S092,Initiative,3
+S092,Task completion,5
+S092,Privacy,5
+S092,Punctuality,4
+S092,Safety,1
+S092,Issue reporting,4
+S093,Professionalism,5
+S093,Attitude,4
+S093,Initiative,4
+S093,Task completion,5
+S093,Privacy,
+S093,Punctuality,4
+S093,Safety,5
+S093,Issue reporting,5
+S094,Professionalism,
+S094,Attitude,
+S094,Initiative,2
+S094,Task completion,4
+S094,Privacy,1
+S094,Punctuality,3
+S094,Safety,5
+S094,Issue reporting,5
+S095,Professionalism,4
+S095,Attitude,2
+S095,Initiative,5
+S095,Task completion,1
+S095,Privacy,5
+S095,Punctuality,4
+S095,Safety,4
+S095,Issue reporting,5
+S096,Professionalism,4
+S096,Attitude,3
+S096,Initiative,5
+S096,Task completion,4
+S096,Privacy,4
+S096,Punctuality,5
+S096,Safety,4
+S096,Issue reporting,
+S097,Professionalism,4
+S097,Attitude,4
+S097,Initiative,4
+S097,Task completion,4
+S097,Privacy,
+S097,Punctuality,5
+S097,Safety,4
+S097,Issue reporting,4
+S098,Professionalism,4
+S098,Attitude,1
+S098,Initiative,4
+S098,Task completion,
+S098,Privacy,5
+S098,Punctuality,1
+S098,Safety,4
+S098,Issue reporting,
+S099,Professionalism,5
+S099,Attitude,
+S099,Initiative,
+S099,Task completion,4
+S099,Privacy,1
+S099,Punctuality,3
+S099,Safety,3
+S099,Issue reporting,
+S100,Professionalism,1
+S100,Attitude,5
+S100,Initiative,5
+S100,Task completion,
+S100,Privacy,4
+S100,Punctuality,4
+S100,Safety,
+S100,Issue reporting,4
+S101,Professionalism,4
+S101,Attitude,
+S101,Initiative,1
+S101,Task completion,5
+S101,Privacy,5
+S101,Punctuality,
+S101,Safety,1
+S101,Issue reporting,5
+S102,Professionalism,5
+S102,Attitude,2
+S102,Initiative,5
+S102,Task completion,
+S102,Privacy,5
+S102,Punctuality,2
+S102,Safety,5
+S102,Issue reporting,4
+S103,Professionalism,4
+S103,Attitude,4
+S103,Initiative,
+S103,Task completion,4
+S103,Privacy,1
+S103,Punctuality,
+S103,Safety,2
+S103,Issue reporting,
+S104,Professionalism,
+S104,Attitude,5
+S104,Initiative,4
+S104,Task completion,1
+S104,Privacy,5
+S104,Punctuality,5
+S104,Safety,1
+S104,Issue reporting,5
+S105,Professionalism,5
+S105,Attitude,5
+S105,Initiative,3
+S105,Task completion,5
+S105,Privacy,5
+S105,Punctuality,1
+S105,Safety,4
+S105,Issue reporting,4
+S106,Professionalism,5
+S106,Attitude,5
+S106,Initiative,4
+S106,Task completion,4
+S106,Privacy,4
+S106,Punctuality,2
+S106,Safety,
+S106,Issue reporting,1
+S107,Professionalism,5
+S107,Attitude,5
+S107,Initiative,5
+S107,Task completion,4
+S107,Privacy,4
+S107,Punctuality,4
+S107,Safety,
+S107,Issue reporting,
+S108,Professionalism,1
+S108,Attitude,4
+S108,Initiative,
+S108,Task completion,1
+S108,Privacy,5
+S108,Punctuality,5
+S108,Safety,5
+S108,Issue reporting,4
+S109,Professionalism,5
+S109,Attitude,5
+S109,Initiative,2
+S109,Task completion,5
+S109,Privacy,4
+S109,Punctuality,5
+S109,Safety,5
+S109,Issue reporting,
+S110,Professionalism,5
+S110,Attitude,5
+S110,Initiative,
+S110,Task completion,5
+S110,Privacy,4
+S110,Punctuality,4
+S110,Safety,2
+S110,Issue reporting,4
+S111,Professionalism,
+S111,Attitude,4
+S111,Initiative,
+S111,Task completion,5
+S111,Privacy,5
+S111,Punctuality,3
+S111,Safety,5
+S111,Issue reporting,
+S112,Professionalism,
+S112,Attitude,5
+S112,Initiative,
+S112,Task completion,5
+S112,Privacy,5
+S112,Punctuality,5
+S112,Safety,5
+S112,Issue reporting,5
