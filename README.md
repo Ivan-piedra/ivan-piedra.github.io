@@ -4,7 +4,7 @@
 
 I’m a UCLA graduate student with a background in economics. I’m looking for data science and analytics roles where I can help teams understand their customers and improve how they operate.
 
-[View portfolio](https://syguo7.github.io/) · [Download the portfolio PDF](Shiyu-Guo-Portfolio.pdf)
+[View portfolio](https://syguo7.github.io/) · [Resume PDF](https://syguo7.github.io/Shiyu-Guo-Resume.pdf) · [Portfolio PDF](https://syguo7.github.io/Shiyu-Guo-Portfolio.pdf)
 
 ## Selected projects
 
